@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sisben persona</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .content-section { background-image: url('imagenes/personas.png'); }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo"><img src="imagenes/logo.png" alt="Logo sisben"></div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Menu</a></li>
+        <li><a href="beneficiaries.html">beneficiarios</a></li>
+        <li><a href="home.html">hogar</a></li>
+        <li><a href="person.html">persona</a></li>
+        <li><a href="programs.html">programa</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="content-section">
+    <h1 class="page-title">Persona</h1>
+    <section>
+      <form id="postSqlForm-person">
+        <label for="name">Nombre:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="edad">Edad:</label>
+        <input type="number" id="edad" name="edad" required>
+
+        <label for="sex">Sexo:</label>
+        <input type="text" id="sex" name="sex" required>
+
+        <label for="homes_id_homes">ID Vivienda:</label>
+        <input type="number" id="homes_id_homes" name="homes_id_homes" required>
+
+        <button type="submit">Guardar</button>
+      </form>
+      <p id="postSqlResult"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>"Sisbén: Tu puerta de acceso a los programas sociales."</p>
+  </footer>
+
+  <script src="./js/person.js"></script>
+</body>
+</html>

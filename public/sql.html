@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Test index</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div>
+    <h1>SQL Operations</h1>
+    <section>
+      <h2>Post Operation (generic)</h2>
+      <form id="postSqlForm">
+        <label for="param1">Parameter 1:</label>
+        <input type="text" id="param1" name="param1" required>
+
+        <label for="param2">Parameter 2:</label>
+        <input type="text" id="param2" name="param2" required>
+
+        <label for="paramN">Parameter N:</label>
+        <input type="text" id="paramN" name="paramN" required>
+
+        <button type="submit">Send</button>
+      </form>
+      <p id="postSqlResult"></p>
+    </section>
+
+    <section>
+      <h2>Get All Persons</h2>
+      <button id="getAllBtn">Get All</button>
+      <ul id="getAllResult"></ul>
+    </section>
+
+    <section>
+      <h2>Get Person by ID</h2>
+      <form id="getOneSqlForm">
+        <label for="id">id:</label>
+        <input type="text" id="id" name="id" required>
+        <button type="submit">Send</button>
+      </form>
+      <ul id="getOneResult"></ul>
+    </section>
+  </div>
+
+  <script src="./js/sql.js"></script>
+</body>
+</html>
